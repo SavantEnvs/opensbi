@@ -1,0 +1,9 @@
+project: savantenvs/opensbi
+target: fuzz_libfdt
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_libfdt/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_libfdt
+    libfuzzer: true
+    timeout: 5

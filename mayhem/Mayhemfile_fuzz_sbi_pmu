@@ -1,0 +1,9 @@
+project: savantenvs/opensbi
+target: fuzz_sbi_pmu
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sbi_pmu/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sbi_pmu @@
+    afl: true
+    timeout: 5

@@ -1,0 +1,9 @@
+project: savantenvs/opensbi
+target: fuzz_sbi_dbtr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_sbi_dbtr/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sbi_dbtr @@
+    afl: true
+    timeout: 5
